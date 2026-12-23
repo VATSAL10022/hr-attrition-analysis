@@ -1,0 +1,11 @@
+JobLevel,OverTime,employees,attrition_pct
+1,No,387,15.8
+1,Yes,156,52.6
+2,No,388,6.7
+2,Yes,146,17.8
+3,No,155,12.3
+3,Yes,63,20.6
+4,No,73,2.7
+4,Yes,33,9.1
+5,No,51,3.9
+5,Yes,18,16.7

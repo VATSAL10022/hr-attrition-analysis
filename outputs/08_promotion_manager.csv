@@ -1,0 +1,7 @@
+grouping,band,employees,attrition_pct
+Years since promotion,Promoted this year,581,18.9
+Years since promotion,1-3 yrs,568,15.0
+Years since promotion,4+ yrs,321,13.1
+Years with manager,New manager (<1 yr),263,32.3
+Years with manager,1-3 yrs,562,14.2
+Years with manager,4+ yrs,645,11.2

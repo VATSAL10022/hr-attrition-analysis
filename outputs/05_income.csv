@@ -1,0 +1,5 @@
+IncomeBand,min_income,max_income,employees,attrition_pct,avg_income_left,avg_income_stayed
+Low,1009,2911,369,29.3,2261.0,2393.0
+Medium,2926,4908,366,14.2,3882.0,3978.0
+High,4930,8376,367,10.6,6248.0,6174.0
+Very High,8380,19999,368,10.3,11705.0,13716.0

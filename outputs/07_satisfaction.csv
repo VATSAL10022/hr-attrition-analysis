@@ -1,0 +1,13 @@
+survey,answer,employees,attrition_pct
+Environment satisfaction,Low,284,25.4
+Environment satisfaction,Medium,287,15.0
+Environment satisfaction,High,453,13.7
+Environment satisfaction,Very High,446,13.5
+Job satisfaction,Low,289,22.8
+Job satisfaction,High,442,16.5
+Job satisfaction,Medium,280,16.4
+Job satisfaction,Very High,459,11.3
+Work-life balance,Bad,80,31.3
+Work-life balance,Best,153,17.6
+Work-life balance,Good,344,16.9
+Work-life balance,Better,893,14.2
